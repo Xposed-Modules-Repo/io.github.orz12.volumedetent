@@ -1,8 +1,10 @@
 # 音量档位
 
-VolumeDetent 调整安卓设备音量键加减时的档位。每一级的具体值可以自己定，方便做更细的设置。应用里已经放了一套推荐方案，也可以改成自己的。使用前需要在 LSPosed 中勾选系统框架。
+VolumeDetent 调整安卓设备音量键加减时的档位，可自定义每一级的具体值，方便精细化设置。已内置推荐方案，可自由编辑。需勾选系统框架。
 
 已在 ColorOS 17（Android 17）、HyperOS 1（Android 13）上测试通过。
+
+![音量档位设置页](Screenshot.jpg)
 
 源码：https://github.com/orz12/VolumeDetent
 
@@ -10,10 +12,8 @@ VolumeDetent 调整安卓设备音量键加减时的档位。每一级的具体�
 
 1. 安装模块，在 LSPosed 中启用，作用域勾选「系统框架」，然后重启或软重启。
 2. 打开「音量档位」。输入框用逗号分隔每一档，例如 `1, 2, 4, 8, 16`。超过当前媒体音量上限的值会被忽略。0 是静音，不用写进列表。
-3. 可以点「一键使用推荐方案」，或自己改完后点「保存自定义配置」。点「恢复系统默认档位」则音量键回到系统原来的步进。
+3. 点「一键使用推荐方案」即可用上内置方案，也可以自己改完后点「保存自定义配置」。点「恢复系统默认档位」则音量键回到系统原来的步进。
 4. 音量滑动条不受这些档位约束，只有音量键会按列表跳档。
-
-推荐方案在低档更密，并自动带上当前系统上限：1、2、4、8、16、24、32、48、64、80、112，再加上上限。
 
 ## English
 
@@ -25,5 +25,5 @@ Source: https://github.com/orz12/VolumeDetent
 
 1. Enable the module in LSPosed, check System Framework, then reboot or soft reboot.
 2. Open VolumeDetent. Enter the stops separated by commas. Values above the current media-volume maximum are ignored. 0 is mute and is not part of the list.
-3. Use the recommended preset, save your own list, or restore the system steps.
+3. Tap the recommended-preset button to use the built-in scheme, save your own list, or restore the system steps.
 4. The volume slider is unchanged. Only the volume keys follow the list.
